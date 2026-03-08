@@ -1,6 +1,6 @@
 # Explorer
 
-**Category:** Reverse Engineering | **Difficulty:** Hard (400 pts, 3 solves) | **Flag:** `dice{twisty_rusty_kernel_maze}`
+**Category:** Reverse Engineering | **Difficulty:** Hard | **Flag:** `dice{twisty_rusty_kernel_maze}`
 
 ## Overview
 A Linux kernel module written in Rust implements a 3D maze game accessible via `/dev/challenge` ioctls. Navigate the maze, avoid decoy exits, find the real exit, and read the flag.
