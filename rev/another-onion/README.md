@@ -1,6 +1,6 @@
 # another-onion
 
-**Category:** Reversing | **Difficulty:** Hard (500 pts, 14 solves) | **Flag:** `dice{5p33d_1s_a1s0_imp0rtant_1n_r3ver5e_3ngineer1ng}`
+**Category:** Reversing | **Difficulty:** Hard | **Flag:** `dice{5p33d_1s_a1s0_imp0rtant_1n_r3ver5e_3ngineer1ng}`
 
 ## Overview
 
