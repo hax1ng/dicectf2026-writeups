@@ -1,0 +1,45 @@
+# Binaries
+*.o
+*.so
+*.so.*
+*.elf
+*.bin
+*.wasm
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Challenge artifacts (large files)
+*.cpio.gz
+*.zkey
+*.crs.bin
+bzImage
+initramfs/
+libc.so.*
+ld-linux-*.so.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Docker
+Dockerfile
+
+# Node
+node_modules/
+package-lock.json
+
+# Claude
+CLAUDE.md
+.claude/
